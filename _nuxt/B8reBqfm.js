@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$n as e,K as t,R as n,Xn as r,ir as i,nr as a,ri as o,tr as s,vr as c,xr as l}from"#entry";var u={class:`no-data`,role:`status`},d={class:`tip`},f=Object.assign(n(i({__name:`NoData`,props:{tip:{default:`暂无数据`}},setup(n){return(i,f)=>(c(),e(`div`,u,[a(t,{name:`i-lucide-inbox`,class:`icon`}),r(`div`,d,[l(i.$slots,`default`,{},void 0,!0),s(o(n.tip),1)])]))}}),[[`__scopeId`,`data-v-dd927605`]]),{__name:`NoData`});export{f as t};

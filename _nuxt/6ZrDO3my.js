@@ -1,0 +1,1 @@
+import{Sn as e,Wr as t,ir as n}from"#entry";import{t as r}from"./DR1-jlFY.js";var i=n({setup(){if(r){let n=t({link:[]});e(n);let{webManifest:i}=r;if(i){let{href:e,useCredentials:t}=i;t?n.value.link.push({rel:`manifest`,href:e,crossorigin:`use-credentials`}):n.value.link.push({rel:`manifest`,href:e})}}return()=>null}});export{i as default};
