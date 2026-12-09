@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{R as e,Zn as t,vr as n}from"#entry";import{t as r}from"./yR-tYK1t.js";var i={};function a(e,i){return n(),t(r,{page:1})}var o=e(i,[[`render`,a]]);export{o as default};
