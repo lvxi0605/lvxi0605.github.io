@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$n as e,$r as t,R as n,Xn as r,ir as i,nr as a,ri as o,t as s,vr as c}from"#entry";import{t as l}from"./CL6OChGP.js";var u={class:`home-hero`},d={class:`hero-line`},f=n(i({__name:`index`,setup(n){let i=s();return(n,s)=>(c(),e(`div`,null,[r(`header`,u,[s[0]||=r(`h1`,{class:`hero-line`},[r(`span`,null,`不忘初心`)],-1),r(`p`,d,[r(`span`,null,o(t(i).siteDescription),1)])]),a(l,{page:1})]))}}),[[`__scopeId`,`data-v-c43b1378`]]);export{f as default};

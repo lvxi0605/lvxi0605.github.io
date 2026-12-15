@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./BoIGozAS.js";import{$r as e,An as t,Yn as n,Zn as r,ir as i,vr as a}from"#entry";import{t as o}from"./CL6OChGP.js";var s=i({__name:`[slug]`,setup(i){let s=t(),c=n(()=>{let e=String(s.params.slug??`index1`);return Number.parseInt(e.substring(5),10)||1});return(t,n)=>(a(),r(o,{page:e(c)},null,8,[`page`]))}});export{s as default};
